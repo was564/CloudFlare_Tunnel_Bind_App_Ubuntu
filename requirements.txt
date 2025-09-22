@@ -1,0 +1,3 @@
+build-essential
+qt6-base-dev
+cmake
